@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://delb7943-ops.github.io/number-khaleh-pro/sitemap.xml
